@@ -77,7 +77,7 @@ int main() {
                     printf("[probe] STM32 accepted it (unexpected - check signature logic)\n");
                     break;
                 case gateway::UartResult::REJECTED:
-                    printf("[probe] STM32 responded (NACK on bad signature - this is expected and means wiring works!)\n");
+                    printf("[probe] STM32 responded (NACK on bad signature this is expected and means wiring works)\n");
                     break;
                 case gateway::UartResult::TIMEOUT:
                     printf("[probe] no response from STM32 - check wiring/baud/reset state\n");
